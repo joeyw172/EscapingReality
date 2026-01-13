@@ -1,16 +1,21 @@
 <html>
   <head>
     <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
-    <script src="ball.js"></script>
+    <script src="animals.js"></script>
     <script src="script.js"></script>
+    <script src="bulbasaur.js"></script>
   </head>
   <body>
     <a-scene>
       <a-camera active id="mainCamera" position="0 1.6 0">
         <a-cursor></a-cursor>
       </a-camera>
-      
-      <a-plane position="0 0 -4" rotation="-90 0 0" width="45" height="45" color="#7BC8A4"></a-plane>
+      <a-assets>
+        <a-asset-item id="animals" src="models/quirky-free-animals-pack/scene.gltf"></a-asset-item>
+        <a-asset-item id="bulbasauranimated" src="bulbasaur-pokemon-animated/scene.gltf"></a-asset-item>
+        <a-asset-item id="bulbasaur" src="001.glb"></a-asset-item>
+      </a-assets>
+        <a-plane position="0 0 -4" rotation="-90 0 0" width="45" height="45" color="#7BC8A4"></a-plane>
       <a-sky color="#ECECEC"></a-sky>
 
 
